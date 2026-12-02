@@ -1,4 +1,8 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/mentoria", "destination": "/#programa", "permanent": true },
+    { "source": "/mentoria.html", "destination": "/#programa", "permanent": true }
+  ]
 }
