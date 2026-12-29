@@ -537,6 +537,31 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+<style>
+  /* ---------- invitación y test ---------- */
+  .banda p.invita{ font-family:'Jost',sans-serif; font-weight:600; font-size:25px; line-height:1.45; color:#3db4df; margin-top:34px; }
+  section.t{ max-width:none; padding:0; background:rgb(239,42,95); color:#fff; overflow:hidden; }
+  .t-in{ max-width:1320px; margin:0 auto; display:grid; grid-template-columns:1fr 1.05fr; align-items:center; gap:56px; padding:0 64px 0 0; }
+  .t-art{ align-self:end; line-height:0; }
+  .t-art img{ width:100%; display:block; -webkit-mask-image:linear-gradient(90deg,#000 96%,transparent 100%); mask-image:linear-gradient(90deg,#000 96%,transparent 100%); }
+  .t-tx{ padding:48px 0; }
+  .t .t-pre{ font-family:'Jost',sans-serif; font-weight:500; font-size:44px; line-height:1; letter-spacing:.2em; color:#0d0c0b; margin-bottom:18px; }
+  .t h2{ font-family:'Cormorant Garamond',serif !important; font-weight:400 !important; font-size:64px !important; line-height:1.05 !important; color:#fff !important; margin:0 !important; }
+  .t p{ font-family:'Jost',sans-serif; font-size:20px; line-height:1.7; color:#fff; margin:0 0 14px; text-align:left; }
+  .t p.t-sub{ font-family:'Cormorant Garamond',serif; font-style:italic; font-size:36px; line-height:1.2; margin:10px 0 28px; }
+  .t-nb{ white-space:nowrap; }
+  .t-bt{ display:inline-block; margin-top:16px; background:#0d0c0b; color:#fff; font-family:'Jost',sans-serif; font-weight:500; font-size:17px; padding:17px 32px; border:0; border-radius:2px; cursor:pointer; }
+  @media (max-width:980px){
+    .banda p.invita{ font-size:23px; }
+    .t-in{ grid-template-columns:1fr; padding:0; gap:0; }
+    .t-art img{ height:400px; object-fit:cover; object-position:50% 0; -webkit-mask-image:linear-gradient(#000 80%,transparent 98%); mask-image:linear-gradient(#000 80%,transparent 98%); }
+    .t-tx{ padding:22px 24px 52px; }
+    .t .t-pre{ font-size:34px; margin-bottom:14px; }
+    .t h2{ font-size:46px !important; }
+    .t p.t-sub{ font-size:30px; margin-bottom:20px; }
+    .t-bt{ display:block; width:100%; text-align:center; }
+  }
+</style>
 </head>
 <body>
 
@@ -604,24 +629,22 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
       <p class="fin">Pero si quieres ser tú el que encuentre el origen de tu insatisfacción y cómo terminar con ella, <strong>me buscas a mí.</strong></p>
       <p class="yo-b">Soy <span class="cel">Ximena Burgos</span>, escritora especialista en el Ego, y necesitas conocerlo, porque él dirige tu vida.</p>
       <p class="yo-b">En mi <span class="cel">mentoría 1:1</span> recuperarás tu soberanía interior para activar tu conciencia creadora y desidentificarte del personaje que crea tus ideas limitantes.</p>
-      <p class="yo-b">Te invito a descubrir qué tipo de Ego tienes y comencemos juntos a disolverlo:</p>
-      <div class="banda-cta"><a class="btn-primary" href="#test">Test de tu Ego</a></div>
+      <p class="invita">Te invito a descubrir qué tipo de Ego tienes y comencemos juntos a disolverlo.</p>
     </div>
   </section>
 
   <!-- TE SUENA -->
-  <section class="suena" id="test">
-    <div class="suena-in">
-      <span class="eyebrow">La hora de la verdad</span>
-      <h2>Test de tu Ego:</h2>
-      <ul class="suena-list">
-        <li>Te repites una historia que te limita y, aunque te das cuenta, no logras salir de ella.</li>
-        <li>Tu Voz Interior es muy autocrítica: nada de lo que haces parece suficiente.</li>
-        <li>Le das vueltas a todo, incluso cuando quieres descansar.</li>
-        <li>Ya intentaste calmarte con herramientas sueltas, y no funcionó.</li>
-        <li>Sientes cansancio de “luchar”, y quieres estar en paz sin necesitar que todo sea perfecto.</li>
-      </ul>
-      <p class="suena-cierre">No es falta de voluntad. <em>Es una historia que tu Ego te está contando, y se puede cambiar.</em></p>
+  <section class="t" id="test">
+    <div class="t-in">
+      <div class="t-art"><img src="/imagenes/inicio/david-tatuado.jpg" alt="El David de Miguel Ángel con tatuajes"></div>
+      <div class="t-tx">
+        <div class="t-pre">TEST</div>
+        <h2>La hora de la verdad.</h2>
+        <p class="t-sub">¿Qué tipo de Ego dirige tu vida?</p>
+        <p>Dos minutos para saberlo. Tu resultado te llega por <span class="t-nb">e-mail</span> y, desde ahí, te escribiré frecuentemente para impulsar tu liberación del Ego.</p>
+        <p>Si no quieres que te escriba, no hagas el test. No hay problema.</p>
+        <button type="button" class="t-bt">Sí, igual quiero saberlo</button>
+      </div>
     </div>
   </section>
 
